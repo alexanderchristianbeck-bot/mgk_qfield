@@ -1,0 +1,14 @@
+# Generated and collected data must stay out of the public repository.
+*.gpkg
+*.gpkg-*
+*.qgz
+*.qgz*
+*.qgs
+*.qgs~
+*.qgd
+*.qgd-*
+*.qfield
+DCIM/
+kobo_choice_mapping.csv
+__pycache__/
+*.pyc
